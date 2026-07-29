@@ -1,8 +1,11 @@
 # 🚀 Azureon Releases
 
-Official release repository for Azureon applications.
+Official GitHub release repository for Azureon applications.
 
-Download the latest stable installers, portable builds, and future updates from this repository.
+Download the latest stable Windows installers and Android builds directly from GitHub Releases.
+
+🌐 Website  
+https://azureon.cfd
 
 ---
 
@@ -12,32 +15,35 @@ Download the latest stable installers, portable builds, and future updates from 
 |------------|---------|--------|
 | LAZYCUT | v0.1.0 | ✅ Stable |
 | LazyContext | v1.0.0 | ✅ Stable |
-| LazyPublish | v0.1.0 | 🚧 Coming Soon |
+| LazyPublish | v0.1.0 | ✅ Stable |
+| YT Downloader | v2.1.0 | ✅ Stable |
+| FantasiaX | v1.0.0 | ✅ Stable |
+| Downloader by Rohan | v3.0.0 | ✅ Stable |
 
 ---
 
-# ⚡ Workflow
+# ⚡ Azureon Workflow
 
-Azureon is built to make content creation faster without sacrificing quality.
+Azureon is an ecosystem of applications built to simplify the complete content creation workflow.
 
 Typical workflow:
 
-Import → Edit → Organize → Export → Publish
+Import → Edit → Generate Context → Publish → Share
 
-The goal is to remove repetitive work so creators can focus on creating instead of fighting their software.
+Each application focuses on solving a specific part of the creative process while working seamlessly with the others.
 
 ---
 
 # 🎬 About Me
 
-I'm Rohan, a video editor focused on building tools that improve real editing workflows.
+I'm Rohan, a video editor and developer building software that improves real editing workflows.
 
 ### Experience
 
 - Adobe After Effects
 - DaVinci Resolve
 - Motion Graphics
-- VFX
+- Visual Effects (VFX)
 - Color Grading
 - Workflow Automation
 - UI/UX Design
@@ -45,7 +51,13 @@ I'm Rohan, a video editor focused on building tools that improve real editing wo
 
 ---
 
-# 🌐 Official Website
+## 📥 Downloads
+
+All releases are distributed through GitHub Releases for fast and reliable downloads.
+
+---
+
+## 🌐 Official Website
 
 https://azureon.cfd
 
