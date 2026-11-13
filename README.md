@@ -4,7 +4,7 @@ Official GitHub release repository for Azureon applications.
 
 Download the latest stable Windows installers and Android builds directly from GitHub Releases.
 
-🌐 Website  
+🌐 **Website:**  
 https://azureon.cfd
 
 ---
@@ -19,6 +19,16 @@ https://azureon.cfd
 | YT Downloader | v2.1.0 | ✅ Stable |
 | FantasiaX | v1.0.0 | ✅ Stable |
 | Downloader by Rohan | v3.0.0 | ✅ Stable |
+| **Sur** | **v1.13** | ✅ Stable |
+
+### 🎵 Sur v1.13
+
+Available for both platforms:
+
+- Windows PC
+- Android
+
+Both versions share the same Sur v1.13 release.
 
 ---
 
@@ -54,6 +64,8 @@ I'm Rohan, a video editor and developer building software that improves real edi
 ## 📥 Downloads
 
 All releases are distributed through GitHub Releases for fast and reliable downloads.
+
+Choose the application and version you need, then download the appropriate build for your device.
 
 ---
 
