@@ -19,7 +19,7 @@ https://azureon.cfd
 | YT Downloader | v2.1.0 | ✅ Stable |
 | FantasiaX | v1.0.0 | ✅ Stable |
 | Downloader by Rohan | v3.0.0 | ✅ Stable |
-| **Sur** | **v1.13** | ✅ Stable |
+| **Sur** | **v1.20** | ✅ Stable |
 
 ### 🎵 Sur v1.13
 
