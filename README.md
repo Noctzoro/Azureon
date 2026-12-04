@@ -21,14 +21,14 @@ https://azureon.cfd
 | Downloader by Rohan | v3.0.0 | ✅ Stable |
 | **Sur** | **v1.20** | ✅ Stable |
 
-### 🎵 Sur v1.13
+### 🎵 Sur v1.20
 
 Available for both platforms:
 
 - Windows PC
 - Android
 
-Both versions share the same Sur v1.13 release.
+Both versions are part of the same Sur v1.20 release, with improved playback, redesigned UI, enhanced PC–Android synchronization, lyrics support, download management, and performance improvements.
 
 ---
 
@@ -38,7 +38,7 @@ Azureon is an ecosystem of applications built to simplify the complete content c
 
 Typical workflow:
 
-Import → Edit → Generate Context → Publish → Share
+**Import → Edit → Generate Context → Publish → Share**
 
 Each application focuses on solving a specific part of the creative process while working seamlessly with the others.
 
