@@ -54,17 +54,6 @@ Sur is a cross-platform music player built to deliver a seamless listening exper
 
 ---
 
-# ⚡ Azureon Ecosystem
-
-Azureon is an ecosystem of applications designed to simplify digital workflows, productivity, and content creation.
-
-**Typical Workflow:**
-
-Import → Edit → Generate Context → Publish → Share
-
-Each application focuses on a specific purpose while contributing to the larger Azureon ecosystem.
-
----
 
 # 🎬 About the Developer
 
