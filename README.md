@@ -32,6 +32,8 @@ Releases are listed in reverse chronological order, with the newest release appe
 
 **Latest Version: v1.20**
 
+**Release Date: 10 December 2026**
+
 Available for:
 
 - Windows PC
