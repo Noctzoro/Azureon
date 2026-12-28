@@ -97,3 +97,9 @@ All rights reserved.
 ---
 
 **Built by Rohan.**
+
+---
+
+## Feedback
+
+Found a bug, or have a suggestion for one of the applications? Please open an issue in this repository and include the application name, its version, and your device or operating system so the problem can be reproduced and fixed faster.
