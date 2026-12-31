@@ -80,6 +80,14 @@ Choose an application, open its release page, and download the appropriate build
 
 For the latest versions, check the releases listed at the top of this repository.
 
+## How to download
+
+1. Open the **Releases** section of this repository.
+2. Pick the application and version you want (newest first).
+3. Download the build for your device from that release's assets.
+4. If something does not work, open an issue with the application name, version, and your device or operating system.
+
+
 ---
 
 # 🌐 Official Website
