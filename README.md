@@ -111,3 +111,16 @@ All rights reserved.
 ## Feedback
 
 Found a bug, or have a suggestion for one of the applications? Please open an issue in this repository and include the application name, its version, and your device or operating system so the problem can be reproduced and fixed faster.
+
+## Choosing the right download
+
+- Start from the **Latest Releases** table at the top of this README —
+  it lists the newest version of each application first.
+- On a release page, download the asset that matches your device:
+  the Windows build for a PC, the Android build (`.apk`) for a phone.
+- If an older version is listed next to a newer one (for example an
+  earlier Sur by Rohan release), prefer the one marked **Latest**
+  unless you specifically need the older build.
+- After downloading, if the app does not install or open, note the
+  application name, version, and your device or operating system,
+  then open an issue — see **Feedback** above.
